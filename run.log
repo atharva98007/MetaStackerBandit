@@ -1,0 +1,9 @@
+2026-05-18 16:42:37 - INFO - Job execution started.
+2026-05-18 16:42:37 - INFO - Loading configuration from: config.yaml
+2026-05-18 16:42:37 - INFO - Config loaded successfully. Version: v1, Window: 5, Seed: 42
+2026-05-18 16:42:37 - INFO - Loading dataset from: data.csv
+2026-05-18 16:42:37 - INFO - Detected fully quote-enclosed CSV rows. Cleaning quotes...
+2026-05-18 16:42:37 - INFO - Dataset loaded with 10000 initial rows.
+2026-05-18 16:42:37 - INFO - Computing rolling mean...
+2026-05-18 16:42:37 - INFO - Generating binary signals...
+2026-05-18 16:42:37 - INFO - Job completed successfully. Rows processed: 9996, Signal Rate: 0.4991
